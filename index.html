@@ -4,14 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M. Anedda Studio</title>
+<link rel="icon" href="icons/bunker-breach.png">
 <style>
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #14171c; color: #eceef2; }
-  main { max-width: 680px; margin: 0 auto; padding: 56px 24px; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px; }
   h1 { font-size: 2rem; margin: 0 0 8px; color: #f28c28; }
-  .card { background: #1f242b; border: 1px solid #343b45; border-radius: 12px; padding: 20px 22px; margin-top: 28px; }
-  h2 { margin: 0 0 6px; font-size: 1.25rem; }
-  p { line-height: 1.55; color: #c3c8d0; }
+  .card { display: flex; gap: 18px; align-items: flex-start; background: #1f242b; border: 1px solid #343b45; border-radius: 14px; padding: 18px 20px; margin-top: 20px; }
+  .card img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+  .card div { min-width: 0; }
+  h2 { margin: 2px 0 6px; font-size: 1.2rem; }
+  p { line-height: 1.55; color: #c3c8d0; margin: 0 0 8px; }
   a { color: #ffc448; }
+  .soon { color: #8a929e; }
   footer { margin-top: 40px; font-size: .9rem; color: #8a929e; }
 </style>
 </head>
@@ -19,12 +23,57 @@
 <main>
   <h1>M. Anedda Studio</h1>
   <p>Giochi e app per Android.</p>
+
   <div class="card">
-    <h2>Bunker Breach: Bomber Evo</h2>
-    <p>Puzzle-arcade di demolizione a reazione a catena: campagna da 120 livelli, discesa roguelite e sfida giornaliera.</p>
-    <p><a href="https://play.google.com/store/apps/details?id=com.bunkerbreach.game">Google Play</a> ·
-       <a href="https://amattia.github.io/bunker-breach-privacy/">Privacy</a></p>
+    <img src="icons/bunker-breach.png" alt="Icona Bunker Breach">
+    <div>
+      <h2>Bunker Breach: Bomber Evo</h2>
+      <p>Puzzle-arcade di demolizione a reazione a catena: campagna da 120 livelli, discesa roguelite e sfida giornaliera.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.bunkerbreach.game">Google Play</a> ·
+         <a href="https://amattia.github.io/bunker-breach-privacy/">Privacy</a></p>
+    </div>
   </div>
+
+  <div class="card">
+    <img src="icons/inkseal.png" alt="Icona InkSeal">
+    <div>
+      <h2>InkSeal</h2>
+      <p>Firma e modifica i PDF direttamente dal telefono.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.inkseal.app">Google Play</a> ·
+         <a href="https://amattia.github.io/inkseal-privacy/">Privacy</a></p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="icons/kromatica.png" alt="Icona Kromatica">
+    <div>
+      <h2>Kromatica</h2>
+      <p>Laboratorio fotografico per RAW e foto: sviluppo, colore e ritocco.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.kromatica">Google Play</a> ·
+         <a href="https://amattia.github.io/kromatica-privacy/">Privacy</a></p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="icons/adbuster.png" alt="Icona AdBuster">
+    <div>
+      <h2>AdBuster</h2>
+      <p>Browser senza pubblicità né tracker: veloce, privato, i tuoi dati restano tuoi.</p>
+      <p><span class="soon">Presto su Google Play</span> ·
+         <a href="https://amattia.github.io/adbuster-privacy/">Privacy</a></p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="icons/netkestrel.png" alt="Icona NetKestrel">
+    <div>
+      <h2>NetKestrel</h2>
+      <p>Analizzatore di rete per Wi-Fi e LAN: dispositivi, porte e diagnostica, senza root.</p>
+      <p><span class="soon">Presto su Google Play</span> ·
+         <a href="https://amattia.github.io/netkestrel-privacy/">Privacy</a></p>
+    </div>
+  </div>
+
   <footer>Contatti: <a href="mailto:m.anedda.creative@gmail.com">m.anedda.creative@gmail.com</a></footer>
 </main>
 </body>
